@@ -1,0 +1,65 @@
+# stages:
+#   - test
+
+# variables:
+#   DJANGO_SETTINGS_MODULE: "config.settings"
+#   PIP_CACHE_DIR: "$CI_PROJECT_DIR/.cache/pip"
+#   POETRY_CACHE_DIR: "$CI_PROJECT_DIR/.cache/pypoetry"
+
+# cache:
+#   paths:
+#     - .cache/pip/
+#     - .cache/pypoetry/
+
+# test:
+#   stage: test
+#   image: python:3.11
+#   services:
+#     - name: postgres:latest
+#       alias: postgres
+#       variables:
+#         POSTGRES_DB: "test_db"
+#         POSTGRES_USER: "test_user"
+#         POSTGRES_PASSWORD: "test_password"
+#         POSTGRES_HOST_AUTH_METHOD: "md5"  
+#     - name: redis:latest
+#       alias: redis
+
+#   before_script:
+#     - apt-get update
+#     - apt-get install -y postgresql-client
+#     - sleep 30
+#     - until pg_isready -h postgres -p 5432 -U test_user; do echo "Waiting for postgres..."; sleep 2; done
+#     - pip install poetry
+#     - poetry config virtualenvs.create false
+#     - poetry install --no-root
+#     - python manage.py makemigrations --dry-run --check --verbosity=1 || echo "No new migrations needed"
+#     - python manage.py migrate --verbosity=1
+#   script:
+#     - python manage.py test --verbosity=2 --parallel=1 --noinput --keepdb
+#   only:
+#     - merge_requests
+#   variables:
+#     SECRET_KEY: "$SECRET_KEY"
+#     ALLOWED_HOSTS: "$ALLOWED_HOSTS"
+#     DB_ENGINE: "django.db.backends.postgresql"
+#     DB_NAME: "test_db"  
+#     DB_HOST: "postgres"
+#     DB_USER: "test_user"  
+#     DB_PASSWORD: "test_password"  
+#     DB_PORT: '5432'
+#     CSRF_TRUSTED_ORIGINS: "$CSRF_TRUSTED_ORIGINS"
+#     SEND_PULSE_ID: "$SEND_PULSE_ID"
+#     SEND_PULSE_SECRET: "$SEND_PULSE_SECRET"
+#     REDIS_URL: "redis://redis:6379"  
+#     SUPABASE_URL: "$SUPABASE_URL"
+#     SUPABASE_API_KEY: "$SUPABASE_API_KEY"
+#     SUPABASE_STORAGE_BUCKET: "$SUPABASE_STORAGE_BUCKET"
+#     AWS_ACCESS_KEY_ID: "$AWS_ACCESS_KEY_ID"
+#     AWS_SECRET_ACCESS_KEY: "$AWS_SECRET_ACCESS_KEY"
+#     AWS_STORAGE_BUCKET_NAME: "$AWS_STORAGE_BUCKET_NAME"
+#     AWS_S3_ENDPOINT_URL: "$AWS_S3_ENDPOINT_URL"
+#     AWS_S3_REGION_NAME: "$AWS_S3_REGION_NAME"
+#     AWS_DEFAULT_ACL: "$AWS_DEFAULT_ACL"
+#     SUMMERNOTE_STORAGE_CLASS: "$SUMMERNOTE_STORAGE_CLASS"
+#     SUMMERNOTE_FILE_MAX_SIZE: "5242880"

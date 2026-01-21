@@ -1,0 +1,30 @@
+.promo-code-container {
+    display: flex;
+    align-items: center;
+}
+
+#id_promo_code {
+    padding: 8px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 200px;
+}
+
+.promo-code-button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 14px;
+    margin-left: 10px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.promo-code-button:hover {
+    background-color: #45a049;
+}

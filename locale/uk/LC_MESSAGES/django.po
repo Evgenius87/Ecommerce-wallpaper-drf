@@ -1,0 +1,609 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-02-23 13:31+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n % 1 == 0 && n % 10 == 1 && n % 100 != "
+"11 ? 0 : n % 1 == 0 && n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % "
+"100 > 14) ? 1 : n % 1 == 0 && (n % 10 ==0 || (n % 10 >=5 && n % 10 <=9) || "
+"(n % 100 >=11 && n % 100 <=14 )) ? 2: 3);\n"
+
+#: .\api\v1\banners\models\models.py:11
+msgid "Banner Title"
+msgstr ""
+
+#: .\api\v1\banners\models\models.py:12
+msgid "The main title of the banner."
+msgstr ""
+
+#: .\api\v1\banners\models\models.py:18
+msgid "Banner Subtitle"
+msgstr ""
+
+#: .\api\v1\banners\models\models.py:19
+msgid "An optional subtitle for the banner."
+msgstr ""
+
+#: .\api\v1\banners\models\models.py:23
+msgid "Banner Image"
+msgstr ""
+
+#: .\api\v1\banners\models\models.py:24
+msgid "Upload an image for the banner."
+msgstr ""
+
+#: .\api\v1\banners\models\models.py:29
+msgid "banner__link"
+msgstr ""
+
+#: .\api\v1\banners\models\models.py:33
+msgid "Is Active"
+msgstr ""
+
+#: .\api\v1\banners\models\models.py:34
+msgid "Only active banners will be displayed."
+msgstr ""
+
+#: .\api\v1\banners\models\models.py:39
+msgid "Banner"
+msgstr ""
+
+#: .\api\v1\banners\models\models.py:40
+msgid "Banners"
+msgstr ""
+
+#: .\api\v1\examples\models\models.py:14
+msgid "examples__name"
+msgstr ""
+
+#: .\api\v1\examples\models\models.py:20
+msgid "examples__image"
+msgstr ""
+
+#: .\api\v1\examples\models\models.py:25
+msgid "Example"
+msgstr ""
+
+#: .\api\v1\examples\models\models.py:26
+msgid "Examples"
+msgstr ""
+
+#: .\api\v1\feedbacks\models\models.py:90
+msgid "feedbacks__name"
+msgstr ""
+
+#: .\api\v1\feedbacks\models\models.py:101
+msgid ""
+"The phone number should be in the format: '+999999999'. Up to 15 digits are "
+"allowed."
+msgstr ""
+
+#: .\api\v1\feedbacks\models\models.py:105
+msgid "feedbacks__phone"
+msgstr ""
+
+#: .\api\v1\feedbacks\models\models.py:111
+msgid "feedbacks__messenger"
+msgstr ""
+
+#: .\api\v1\feedbacks\models\models.py:119
+msgid "feedbacks__service_type"
+msgstr ""
+
+#: .\api\v1\feedbacks\models\models.py:126
+msgid "feedbacks__resource_link"
+msgstr ""
+
+#: .\api\v1\feedbacks\models\models.py:130
+msgid "Link to the picture (other resource inclusive)"
+msgstr ""
+
+#: .\api\v1\feedbacks\models\models.py:136
+msgid "feedbacks__message"
+msgstr ""
+
+#: .\api\v1\feedbacks\models\models.py:149
+msgid "feedbacks__uploaded_image"
+msgstr ""
+
+#: .\api\v1\feedbacks\models\models.py:150
+msgid "Type of files: jpg, png. Max size: 10MB."
+msgstr ""
+
+#: .\api\v1\feedbacks\models\models.py:154
+msgid "feedbacks__created-at"
+msgstr ""
+
+#: .\api\v1\feedbacks\models\models.py:167
+msgid "Feedback Entry"
+msgstr ""
+
+#: .\api\v1\feedbacks\models\models.py:168
+msgid "Feedback Entries"
+msgstr ""
+
+#: .\api\v1\interiors\models\models.py:16
+msgid "interiors__name"
+msgstr ""
+
+#: .\api\v1\interiors\models\models.py:22
+msgid "interiors__image"
+msgstr ""
+
+#: .\api\v1\interiors\models\models.py:27
+msgid "Interior"
+msgstr ""
+
+#: .\api\v1\interiors\models\models.py:28
+msgid "Interiors"
+msgstr ""
+
+#: .\api\v1\orders\models\models.py:45
+msgid "order__delivery_city_nova_posta"
+msgstr ""
+
+#: .\api\v1\orders\models\models.py:49
+msgid "order__delivery_department_nova_posta"
+msgstr ""
+
+#: .\api\v1\orders\models\models.py:53
+msgid "Delivery"
+msgstr ""
+
+#: .\api\v1\orders\models\models.py:54
+msgid "Deliveries"
+msgstr ""
+
+#: .\api\v1\orders\models\models.py:74
+msgid "Full Payment"
+msgstr ""
+
+#: .\api\v1\orders\models\models.py:75
+msgid "Partial Payment"
+msgstr ""
+
+#: .\api\v1\orders\models\models.py:83
+msgid "order__user"
+msgstr ""
+
+#: .\api\v1\orders\models\models.py:86
+msgid "order_item__metadata"
+msgstr ""
+
+#: .\api\v1\orders\models\models.py:88
+msgid "order__comment"
+msgstr ""
+
+#: .\api\v1\orders\models\models.py:95
+msgid "order__delivery"
+msgstr ""
+
+#: .\api\v1\orders\models\models.py:100
+msgid "order__payment_type"
+msgstr ""
+
+#: .\api\v1\orders\models\models.py:103
+msgid "order__is_quick_order"
+msgstr ""
+
+#: .\api\v1\orders\models\models.py:106
+msgid "order__created"
+msgstr ""
+
+#: .\api\v1\orders\models\models.py:110
+msgid "Order"
+msgstr ""
+
+#: .\api\v1\orders\models\models.py:111
+msgid "Orders"
+msgstr ""
+
+#: .\api\v1\orders\models\models.py:130
+msgid "order_item__width"
+msgstr ""
+
+#: .\api\v1\orders\models\models.py:133
+msgid "order_item__height"
+msgstr ""
+
+#: .\api\v1\orders\models\models.py:136
+msgid "order_item__area"
+msgstr ""
+
+#: .\api\v1\orders\models\models.py:139
+msgid "order_item__is_size_with_margin"
+msgstr ""
+
+#: .\api\v1\orders\models\models.py:142
+msgid "order_item__is_divided_into_rolls"
+msgstr ""
+
+#: .\api\v1\orders\models\models.py:156
+msgid "order_item__service_city"
+msgstr ""
+
+#: .\api\v1\orders\models\models.py:163
+msgid "order_item__price"
+msgstr ""
+
+#: .\api\v1\orders\models\models.py:166
+msgid "order_item__quantity"
+msgstr ""
+
+#: .\api\v1\orders\models\models.py:181
+msgid "order__crop_image"
+msgstr ""
+
+#: .\api\v1\orders\models\models.py:187
+msgid "order__image"
+msgstr ""
+
+#: .\api\v1\orders\models\models.py:190
+msgid "order_item__color"
+msgstr ""
+
+#: .\api\v1\orders\models\models.py:194
+msgid "Order Item"
+msgstr ""
+
+#: .\api\v1\orders\models\models.py:195
+msgid "Order Items"
+msgstr ""
+
+#: .\api\v1\orders\models\models.py:228
+msgid "additional__is_premium"
+msgstr ""
+
+#: .\api\v1\orders\models\models.py:231
+msgid "additional__is_with_glue"
+msgstr ""
+
+#: .\api\v1\orders\models\models.py:234
+msgid "additional__is_covering_varnish"
+msgstr ""
+
+#: .\api\v1\orders\models\models.py:241
+msgid "Additional"
+msgstr ""
+
+#: .\api\v1\orders\models\models.py:242
+msgid "Additionals"
+msgstr ""
+
+#: .\api\v1\orders\services\order_services.py:52
+#, python-brace-format
+msgid ""
+"order_message__id №{order_id}\n"
+"order_message_phone: {order_phone}\n"
+"order_status: {order_status}\n"
+msgstr ""
+
+#: .\api\v1\orders\services\order_services.py:63
+msgid "new_order_message__title"
+msgstr ""
+
+#: .\api\v1\products\admin\admin.py:61 .\api\v1\textures\admin\admin.py:60
+msgid "No image"
+msgstr ""
+
+#: .\api\v1\products\admin\admin.py:63 .\api\v1\textures\admin\admin.py:62
+msgid "Image"
+msgstr ""
+
+#: .\api\v1\products\models\models.py:37
+msgid "category__name"
+msgstr ""
+
+#: .\api\v1\products\models\models.py:69
+msgid "Black"
+msgstr ""
+
+#: .\api\v1\products\models\models.py:70
+msgid "Gray"
+msgstr ""
+
+#: .\api\v1\products\models\models.py:71
+msgid "White"
+msgstr ""
+
+#: .\api\v1\products\models\models.py:72
+msgid "Red"
+msgstr ""
+
+#: .\api\v1\products\models\models.py:73
+msgid "Orange"
+msgstr ""
+
+#: .\api\v1\products\models\models.py:74
+msgid "Yellow"
+msgstr ""
+
+#: .\api\v1\products\models\models.py:75
+msgid "Brown"
+msgstr ""
+
+#: .\api\v1\products\models\models.py:76
+msgid "Green"
+msgstr ""
+
+#: .\api\v1\products\models\models.py:77
+msgid "Blue"
+msgstr ""
+
+#: .\api\v1\products\models\models.py:78
+msgid "Light blue"
+msgstr ""
+
+#: .\api\v1\products\models\models.py:79
+msgid "Purple"
+msgstr ""
+
+#: .\api\v1\products\models\models.py:80
+msgid "Pink"
+msgstr ""
+
+#: .\api\v1\products\models\models.py:83
+msgid "product__name"
+msgstr ""
+
+#: .\api\v1\products\models\models.py:86
+msgid "product__slug"
+msgstr ""
+
+#: .\api\v1\products\models\models.py:89
+msgid "product__article"
+msgstr ""
+
+#: .\api\v1\products\models\models.py:92
+msgid "product__image"
+msgstr ""
+
+#: .\api\v1\products\models\models.py:95
+msgid "product__created_at"
+msgstr ""
+
+#: .\api\v1\products\models\models.py:98
+msgid "product__updated_at"
+msgstr ""
+
+#: .\api\v1\products\models\models.py:108
+msgid "product__colors"
+msgstr ""
+
+#: .\api\v1\products\models\models.py:110
+msgid "product__is_top"
+msgstr ""
+
+#: .\api\v1\products\models\models.py:113
+msgid "Product"
+msgstr ""
+
+#: .\api\v1\products\models\models.py:114
+msgid "Products"
+msgstr ""
+
+#: .\api\v1\promocodes\models\models.py:63
+#: .\api\v1\promocodes\models\models.py:105
+msgid "promo__promo_code"
+msgstr ""
+
+#: .\api\v1\promocodes\models\models.py:65
+msgid "promo_date_start"
+msgstr ""
+
+#: .\api\v1\promocodes\models\models.py:66
+msgid "promo__date_end"
+msgstr ""
+
+#: .\api\v1\promocodes\models\models.py:67
+msgid "promo__quantity"
+msgstr ""
+
+#: .\api\v1\promocodes\models\models.py:71
+msgid "promo__discount_type"
+msgstr ""
+
+#: .\api\v1\promocodes\models\models.py:74
+msgid "promo__discount_value"
+msgstr ""
+
+#: .\api\v1\promocodes\models\models.py:77
+msgid "promo__limit_for_use"
+msgstr ""
+
+#: .\api\v1\promocodes\models\models.py:80
+msgid "promo__comment_for_manager"
+msgstr ""
+
+#: .\api\v1\promocodes\models\models.py:86
+msgid "promo__creator"
+msgstr ""
+
+#: .\api\v1\promocodes\models\models.py:92
+msgid "promo__users_used"
+msgstr ""
+
+#: .\api\v1\promocodes\models\models.py:99
+msgid "promo__min_price"
+msgstr ""
+
+#: .\api\v1\promocodes\models\models.py:101
+msgid "promo__is_active"
+msgstr ""
+
+#: .\api\v1\promocodes\models\models.py:102
+msgid "promo_is_discount_price"
+msgstr ""
+
+#: .\api\v1\promocodes\models\models.py:106
+msgid "promo__promo_codes"
+msgstr ""
+
+#: .\api\v1\promocodes\services\promocode_services.py:39
+msgid "This promo code is no longer valid. Its usage period has expired."
+msgstr "Цей промокод більше не дійсний. Термін його використання закінчився."
+
+#: .\api\v1\promocodes\services\promocode_services.py:42
+msgid "This promo code is no longer available. The maximum number of uses has been reached."
+msgstr "Цей промокод більше недоступний. Досягнуто максимальну кількість використань."
+
+#: .\api\v1\promocodes\services\promocode_services.py:46
+msgid ""
+"You have already used this promo code [{}] times.\n"
+"The usage limit for your account has been reached."
+msgstr "Ви вже використали цей промокод [кількість] разів. Досягнуто ліміт використання для вашого облікового запису."
+
+#: .\api\v1\promocodes\services\promocode_services.py:52
+msgid "The minimum order amount to use this promo code is [{}] UAH."
+msgstr "Мінімальна сума замовлення для використання цього промокоду – [сума] грн."
+
+#: .\api\v1\promocodes\services\promocode_services.py:56
+msgid "The promo code is not active."
+msgstr "Промо код більше не активний."
+
+#: .\api\v1\promocodes\services\promocode_services.py:60
+msgid ""
+"This promo code is no longer valid. Its usage period has expired.\n"
+"The minimum order amount for this promo code is [{}] UAH."
+msgstr "Цей промокод більше не дійсний. Термін його використання закінчився Мінімальна сума замовлення для цього промокоду – [сума] грн."
+
+#: .\api\v1\promocodes\services\promocode_services.py:87
+msgid "Entered promo code is invalid. Check the correct input."
+msgstr "Введений промокод недійсний. Перевірте правильність введення."
+
+#: .\api\v1\promocodes\views\promocode_views.py:73
+msgid "Promo code applied successfully."
+msgstr "Промокод успішно застосований."
+
+#: .\api\v1\textures\models\models.py:37
+msgid "texture__name"
+msgstr ""
+
+#: .\api\v1\textures\models\models.py:40
+msgid "texture__slug"
+msgstr ""
+
+#: .\api\v1\textures\models\models.py:43
+msgid "texture__image"
+msgstr ""
+
+#: .\api\v1\textures\models\models.py:46
+msgid "texture__description"
+msgstr ""
+
+#: .\api\v1\textures\models\models.py:52
+msgid "texture__is_varnish_coating"
+msgstr ""
+
+#: .\api\v1\textures\models\models.py:59
+msgid "texture__standard_price"
+msgstr ""
+
+#: .\api\v1\textures\models\models.py:66
+msgid "texture__premium_price"
+msgstr ""
+
+#: .\api\v1\textures\models\models.py:73
+msgid "texture__standard_price_with_discount"
+msgstr ""
+
+#: .\api\v1\textures\models\models.py:80
+msgid "texture__premium_price_with_discount"
+msgstr ""
+
+#: .\api\v1\textures\models\models.py:87
+msgid "texture__varnish_price"
+msgstr ""
+
+#: .\api\v1\textures\models\models.py:94
+msgid "texture__varnish_price_with_discount"
+msgstr ""
+
+#: .\api\v1\textures\models\models.py:98
+msgid "Texture"
+msgstr ""
+
+#: .\api\v1\textures\models\models.py:99
+msgid "Textures"
+msgstr ""
+
+#: .\api\v1\textures\models\models.py:130
+msgid "glue_price__area_from"
+msgstr ""
+
+#: .\api\v1\textures\models\models.py:132
+msgid "glue_price__area_to"
+msgstr ""
+
+#: .\api\v1\textures\models\models.py:134
+msgid "glue_price__price"
+msgstr ""
+
+#: .\api\v1\textures\models\models.py:139
+msgid "Glue price"
+msgstr ""
+
+#: .\api\v1\textures\models\models.py:140
+msgid "Glue prices"
+msgstr ""
+
+#: .\api\v1\users\admin.py:23
+msgid "Username"
+msgstr ""
+
+#: .\api\v1\users\auth0backend.py:86
+msgid "Invalid token."
+msgstr ""
+
+#: .\api\v1\users\models.py:81
+msgid "user__email"
+msgstr ""
+
+#: .\api\v1\users\models.py:83
+msgid "user__phone"
+msgstr ""
+
+#: .\api\v1\users\models.py:89
+msgid "user__auth0_id"
+msgstr ""
+
+#: .\api\v1\users\models.py:100
+msgid "User"
+msgstr ""
+
+#: .\api\v1\users\models.py:101
+msgid "Users"
+msgstr ""
+
+#: .\api\v1\users\models.py:125
+msgid "manager__email"
+msgstr ""
+
+#: .\api\v1\users\models.py:126
+msgid "manager__name"
+msgstr ""
+
+#: .\api\v1\users\models.py:127
+msgid "manager__is_active"
+msgstr ""
+
+#: .\config\settings\base.py:111
+msgid "Ukrainian"
+msgstr ""
+
+#: .\config\settings\base.py:112
+msgid "English"
+msgstr ""

@@ -1,0 +1,69 @@
+[run]
+branch = True
+source = .
+omit =
+    */*/tests/
+    */tests/*
+    **/tests.py
+    **/tests*
+    */migrations/*
+    **/migrations*
+    */admins/
+    */factories/*
+    */*/management/*
+    docs_schemas/
+    */templates/
+    utils/
+    k8s/
+    */settings/*
+    */settings.py
+    */__init__.py
+    */admin.py
+    */apps.py
+    */models.py
+    */models/*
+    */urls.py
+    */asgi.py
+    */production.py
+    */wsgi.py
+    */signals.py
+    .coverage
+    .coveragerc
+    .env.sample
+    .gitignore
+    .gitlab-ci.yml
+    .pre-commit-config.yaml
+    create_superuser.py
+    docker-compose.yml
+    Dockerfile
+    entrypoint.sh
+    manage.py
+    poetry.lock
+    pyproject.toml
+    README.md
+
+[report]
+# Coverage report settings
+exclude_lines =
+    # Ignore lines that are not tested
+    pragma: no cover
+    if __name__ == "__main__":
+    def __repr__
+    def __str__
+    def __unicode__
+    raise NotImplementedError
+
+# Show files that are missing coverage
+show_missing = True
+
+# Enable terminal output with coverage percentage
+precision = 2
+fail_under = 85
+
+[html]
+# Settings for generating HTML report
+directory = coverage_html_report
+
+[xml]
+# Settings for generating XML report
+output = coverage.xml

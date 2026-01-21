@@ -1,0 +1,3 @@
+[bandit]
+targets: apps/
+exclude: test_*.py
